@@ -8,6 +8,25 @@ O **NEXUS SOC** é uma aplicação web de monitoramento e triagem de eventos de 
 
 Esta versão pública de portfólio preserva integralmente a arquitetura original de integração com o Wazuh e adiciona um **Demo Mode** autônomo executado diretamente no navegador, permitindo explorar os seis módulos da plataforma sem depender de máquinas virtuais, túnel SSH ou servidores externos.
 
+
+<p align="center">
+  <a href="https://nexus-soc-three.vercel.app/"><img src="docs/screenshots/nexus-soc-screenshots/overview.png" alt="Dashboard Overview do NEXUS SOC em Demo Mode" width="100%" /></a>
+</p>
+
+<p align="center"><strong>4 máquinas virtuais no laboratório original · 3 agentes Wazuh · 6 módulos</strong></p>
+
+---
+
+## Galeria da aplicação
+
+Capturas reais da interface em **Demo Mode**, com dados sintéticos. Clique nas imagens para ampliar.
+
+| Alerts — Monitoramento e triagem | Endpoints — Inventário de agentes |
+| :---: | :---: |
+| [![Central de alertas](docs/screenshots/nexus-soc-screenshots/alerts.png)](docs/screenshots/nexus-soc-screenshots/alerts.png) | [![Inventário de endpoints](docs/screenshots/nexus-soc-screenshots/endpoints.png)](docs/screenshots/nexus-soc-screenshots/endpoints.png) |
+| **Network — Topologia do laboratório** | **Investigations — Gestão de casos** |
+| [![Topologia de rede](docs/screenshots/nexus-soc-screenshots/network.png)](docs/screenshots/nexus-soc-screenshots/network.png) | [![Investigações de segurança](docs/screenshots/nexus-soc-screenshots/investigations.png)](docs/screenshots/nexus-soc-screenshots/investigations.png) |
+
 ---
 
 ## Contexto do projeto
