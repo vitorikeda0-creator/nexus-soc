@@ -1,5 +1,9 @@
 # NEXUS SOC
 
+**[Acessar demonstração interativa — NEXUS SOC](https://nexus-soc-three.vercel.app/)**
+
+> A demonstração pública utiliza dados sintéticos e não está conectada ao ambiente Wazuh real.
+
 O **NEXUS SOC** é uma aplicação web de monitoramento e triagem de eventos de segurança (Security Operations Center), originalmente construída e validada em um laboratório local integrado ao **Wazuh Manager** e ao **Wazuh Indexer**.
 
 Esta versão pública de portfólio preserva integralmente a arquitetura original de integração com o Wazuh e adiciona um **Demo Mode** autônomo executado diretamente no navegador, permitindo explorar os seis módulos da plataforma sem depender de máquinas virtuais, túnel SSH ou servidores externos.
