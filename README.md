@@ -1,6 +1,6 @@
 # NEXUS SOC
 
-**[Acessar demonstração interativa — NEXUS SOC](https://nexus-soc-three.vercel.app/)**
+**[Acessar demonstração interativa — NEXUS SOC](https://projeto-soc-nexus.vercel.app/)**
 
 > A demonstração pública utiliza dados sintéticos e não está conectada ao ambiente Wazuh real.
 
@@ -10,7 +10,7 @@ Esta versão pública de portfólio preserva integralmente a arquitetura origina
 
 
 <p align="center">
-  <a href="https://nexus-soc-three.vercel.app/"><img src="docs/screenshots/nexus-soc-screenshots/overview.png" alt="Dashboard Overview do NEXUS SOC em Demo Mode" width="100%" /></a>
+  <a href="https://projeto-soc-nexus.vercel.app/"><img src="docs/screenshots/nexus-soc-screenshots/overview.png" alt="Dashboard Overview do NEXUS SOC em Demo Mode" width="100%" /></a>
 </p>
 
 <p align="center"><strong>4 máquinas virtuais no laboratório original · 3 agentes Wazuh · 6 módulos</strong></p>
